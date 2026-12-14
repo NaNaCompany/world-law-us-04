@@ -1,28 +1,28 @@
 {
   "repository": "world-law-us-04",
   "counts": {
-    "distinctCodeSections": 1564,
-    "distinctSourceIdentifiers": 1564,
-    "sourceSnapshotRecords": 1564,
-    "sourceTitlePackages": 1,
-    "codeTitlePackages": 1,
+    "distinctCodeSections": 2228,
+    "distinctSourceIdentifiers": 2228,
+    "sourceSnapshotRecords": 2228,
+    "sourceTitlePackages": 2,
+    "codeTitlePackages": 2,
     "appendixPackages": 0,
     "compiledActSections": 0,
     "federalCourtRules": 0,
-    "localNormativeBodyDocuments": 1560,
-    "sourceExcerptDocuments": 4,
-    "tableExcerptDocuments": 4,
+    "localNormativeBodyDocuments": 2222,
+    "sourceExcerptDocuments": 6,
+    "tableExcerptDocuments": 6,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 1564,
-    "localHtmlPages": 1573,
-    "sitemapUrls": 1573,
-    "immutableReleaseSitemapURLs": 1568,
-    "noteContainedSectionsNotCounted": 92,
-    "emptyStatusOnlySourceBlocksNotCounted": 465,
+    "localLawDocuments": 2228,
+    "localHtmlPages": 2242,
+    "sitemapUrls": 2242,
+    "immutableReleaseSitemapURLs": 2236,
+    "noteContainedSectionsNotCounted": 131,
+    "emptyStatusOnlySourceBlocksNotCounted": 558,
     "ruleReferencePlaceholdersNotCounted": 0,
     "externalScheduleReferencesNotCounted": 0
   },
-  "asOf": "2026-12-14T20:26:01.776110+00:00",
+  "asOf": "2026-12-14T21:10:50.012835+00:00",
   "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
   "sourceFamilies": [
     "OLRC-USLM-nonpositive-law-code-sections"
@@ -42,9 +42,25 @@
       "compiledActSections": 0,
       "federalCourtRules": 0,
       "sitemapURLs": 1568
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-04/source-releases/us-title21-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title21-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title21-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title21-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title21-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title21-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 664,
+      "codeSectionSnapshots": 664,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 668
     }
   ],
-  "sourceScope": "Official non-positive-law Title20 federal legislative snapshots only. All1564own bodies/headings/credits matched actual official HTML. No title-wide enactment or individual commencement date is inferred;9literal R.S. credits have no invented date or XML ref. XML creation2026-04-17,release current-through2026-12-02,retrieval and individual legal operation remain distinct.154observed official-index address aliases preserve original en-dash source identifiers/numbers.17short factual repeal fields have18source-bound comparison-only references,including one separately identified renumbering citation;all original words and operative hierarchy remain unchanged. SourceCredit4643factual comparisons are separate.9normative tables in4records are omitted at source positions and explicitly partial.465empty status blocks and92note-contained sections are accounted separately,not reconstructed bodies.23copyright/external-material contexts reproduce only federal legislative wording;no private instructional materials,textbooks,certificates,student data,accessible-format copies,manufacturing data,private works or transferred copyrights are copied or licensed. Six same-prose groups andonecross-old appropriation group preserve distinct credits,programs and statutory contexts;1555exact retained wordings are new to the prior US directory. Source fiscal periods,including2005-2010and2009-plus-five-years,are preserved and do not certify current funding. Eligible enacted notes remain separate intake candidates. No national completeness,current-force,current appropriation,human-review,indexing or ad-delivery guarantee.",
+  "sourceScope": "2228originalEnglishcode snapshots from two non-positive-law packages,Title20andTitle21. Credits,versions,contexts,fiscal periods andsource-language wording remain. Six pages omit tables andare partial. No national completeness,currentforce,current medical/regulatory applicability,current appropriation,humanreview,indexing orad-delivery certification.",
   "humanLegalReview": false,
-  "currentLegalForceCertified": false
+  "currentLegalForceCertified": false,
+  "newReleaseScope": "Official non-positive-law Title21 federal legislative snapshots only. All664own bodies/headings/credits matched actual official HTML. No title-wide enactment,individual commencement,current medical/regulatory applicability orcurrent funding is certified. XMLcreation2026-11-05,release current-through2026-12-02,retrieval andindividual legal operation remain distinct.94observed address aliases preserve original en-dash identifiers andnumbers.19bounded factual fields have20comparison-only references,including one separately identified amendment citation;range-repeal heading,footnote ref2,editorial-note omission andoperative siblings remain exact. SourceCredit1853factual comparisons are separate. Two normative tables in two partial pages are wholly omitted,including five source-bound table-footer paragraphs relocated in official HTML.93empty status blocks and39note-contained sections are not reconstructed bodies. Statutory references to compendia,private standards,master files,data,licensing,trademarks andtrade secrets do not license orreproduce underlying works,monographs,clinical data,submissions,private labels,manufacturing information orconfidential material. Two same-prose groups andtwo cross-old groups retain distinct credits andcontexts;660exact wordings are new to the prior US directory. Eligible enacted notes remain separate intake candidates. No national completeness,current-force,human-review,indexing orad-delivery guarantee."
 }
