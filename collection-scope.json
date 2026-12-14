@@ -1,31 +1,34 @@
 {
   "repository": "world-law-us-04",
   "counts": {
-    "distinctCodeSections": 5212,
-    "distinctSourceIdentifiers": 5212,
-    "sourceSnapshotRecords": 5212,
-    "sourceTitlePackages": 3,
-    "codeTitlePackages": 3,
+    "distinctCodeSections": 5361,
+    "distinctSourceIdentifiers": 5361,
+    "sourceSnapshotRecords": 5361,
+    "sourceTitlePackages": 4,
+    "codeTitlePackages": 4,
+    "positiveLawTitlePackages": 1,
+    "nonPositiveLawTitlePackages": 3,
     "appendixPackages": 0,
     "compiledActSections": 0,
     "federalCourtRules": 0,
-    "localNormativeBodyDocuments": 5203,
+    "localNormativeBodyDocuments": 5352,
     "sourceExcerptDocuments": 9,
     "tableExcerptDocuments": 9,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 5212,
-    "localHtmlPages": 5231,
-    "sitemapUrls": 5231,
-    "immutableReleaseSitemapURLs": 5224,
-    "noteContainedSectionsNotCounted": 653,
-    "emptyStatusOnlySourceBlocksNotCounted": 1066,
+    "localLawDocuments": 5361,
+    "localHtmlPages": 5385,
+    "sitemapUrls": 5385,
+    "immutableReleaseSitemapURLs": 5377,
+    "noteContainedSectionsNotCounted": 681,
+    "emptyStatusOnlySourceBlocksNotCounted": 1089,
     "ruleReferencePlaceholdersNotCounted": 0,
     "externalScheduleReferencesNotCounted": 0
   },
-  "asOf": "2026-12-14T22:19:31.458767+00:00",
-  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "asOf": "2026-12-14T23:15:55.555641+00:00",
+  "sourceFamily": "OLRC-USLM-mixed-positive-and-nonpositive-code-sections",
   "sourceFamilies": [
-    "OLRC-USLM-nonpositive-law-code-sections"
+    "OLRC-USLM-nonpositive-law-code-sections",
+    "OLRC-USLM-positive-law-code-sections"
   ],
   "immutableReleaseDirectories": [
     {
@@ -72,10 +75,25 @@
       "compiledActSections": 0,
       "federalCourtRules": 0,
       "sitemapURLs": 2988
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-04/source-releases/us-title23-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title23-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title23-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title23-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title23-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title23-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 149,
+      "codeSectionSnapshots": 149,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 153
     }
   ],
-  "sourceScope": "5,212 original English code snapshots from three non-positive-law packages, Titles 20–22. Preserve credits, editions, contexts, fiscal periods, source-language wording and historical editions. Nine pages omit tables and are partial. No completeness, current-force, current-funding, human-review, indexing or ad-delivery certification.",
+  "sourceScope": "5,361 original English code snapshots from four packages. Titles 20–22 are non-positive-law compilations; Title 23 is a positive-law title. Preserve credits, editions, contexts, fiscal periods, original wording and history. Nine earlier pages omit tables and are partial. No completeness, individual current-force, current-funding, human-review, indexing or ad-delivery certification.",
   "humanLegalReview": false,
   "currentLegalForceCertified": false,
-  "newReleaseScope": "Official non-positive-law Title 22 federal legislative snapshots only. All 2,984 own bodies, headings and source credits matched actual official HTML. No title-wide enactment, individual commencement, current funding or current legal applicability is certified. XML creation 2026-11-05, release current-through 2026-12-02, retrieval and individual legal operation remain distinct. All 339 source-bound address aliases preserve original en-dash identifiers and numbers. Preserve 72 bounded factual fields and 73 comparison-only references, including a separately identified additional-history citation in section 4858(b), without classifying it as a second repeal or amendment. Preserve 15 literal Revised Statutes credits without invented dates. Five normative tables in three partial pages are omitted at marked positions. Do not reconstruct 508 empty status blocks or 522 note-contained sections. Statutory references to filings, licensing, patents, copyrights, trademarks, confidential information or other underlying works do not license or reproduce those works. Nine same-prose groups and three cross-old groups preserve distinct statutory credits and contexts; 2,972 exact retained wordings are new to the prior separated US directory. This is not national semantic uniqueness. Preserve 19 older 2024 chapter pages, linking 251 new section snapshots with explicit edition and unit differences; section-by-section equivalence is not asserted. Eligible enacted notes remain separate intake candidates. No national completeness, current-force, human-review, indexing or ad-delivery guarantee."
+  "newReleaseScope": "Official positive-law Title 23 federal code snapshots only. All 149 own bodies, headings and source credits matched actual official HTML. The title codification under Public Law 85-767, section 1, August 27, 1958, 72 Stat. 885, is independently located in original XML, actual official front matter and section 101 credit. The title enactment, later amendments, XML creation 2026-09-09, release current-through 2026-12-02, retrieval and individual commencement remain distinct. No claim assigns all current provisions to 1958 or certifies current applicability or funding. No body punctuation or factual-reference normalization is needed. All original numbers, words, qualified hierarchy, 117 items and four subitems remain. Twenty-three empty status blocks and 28 note-contained sections are not reconstructed body pages. Forty-nine foreign XHTML nodes occur wholly inside omitted editorial notes; no normative tables, figures or formulas occur in the retained own bodies. Statutory references to planning products, environmental documents, licenses, non-proprietary connectors and protected data do not reproduce or license actual underlying plans, reports, private standards, personal data, contractor works or confidential material. Public domain lands are not a copyright license. All 149 exact retained body hashes are new to the prior separated US directory, not asserted nationally unique meanings. No matching older Title 23 source identity was found among 114 existing root US metadata records; no historical page is deleted or overwritten. Eligible enacted notes remain separate intake candidates. No national completeness, individual current-force, current-funding, human-review, indexing or ad-delivery guarantee."
 }
