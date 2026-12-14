@@ -1,0 +1,50 @@
+{
+  "repository": "world-law-us-04",
+  "counts": {
+    "distinctCodeSections": 1564,
+    "distinctSourceIdentifiers": 1564,
+    "sourceSnapshotRecords": 1564,
+    "sourceTitlePackages": 1,
+    "codeTitlePackages": 1,
+    "appendixPackages": 0,
+    "compiledActSections": 0,
+    "federalCourtRules": 0,
+    "localNormativeBodyDocuments": 1560,
+    "sourceExcerptDocuments": 4,
+    "tableExcerptDocuments": 4,
+    "figureExcerptDocuments": 0,
+    "localLawDocuments": 1564,
+    "localHtmlPages": 1573,
+    "sitemapUrls": 1573,
+    "immutableReleaseSitemapURLs": 1568,
+    "noteContainedSectionsNotCounted": 92,
+    "emptyStatusOnlySourceBlocksNotCounted": 465,
+    "ruleReferencePlaceholdersNotCounted": 0,
+    "externalScheduleReferencesNotCounted": 0
+  },
+  "asOf": "2026-12-14T20:26:01.776110+00:00",
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "sourceFamilies": [
+    "OLRC-USLM-nonpositive-law-code-sections"
+  ],
+  "immutableReleaseDirectories": [
+    {
+      "base": "https://nanalab.kr/world-law-us-04/source-releases/us-title20-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title20-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title20-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title20-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title20-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title20-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 1564,
+      "codeSectionSnapshots": 1564,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 1568
+    }
+  ],
+  "sourceScope": "Official non-positive-law Title20 federal legislative snapshots only. All1564own bodies/headings/credits matched actual official HTML. No title-wide enactment or individual commencement date is inferred;9literal R.S. credits have no invented date or XML ref. XML creation2026-04-17,release current-through2026-12-02,retrieval and individual legal operation remain distinct.154observed official-index address aliases preserve original en-dash source identifiers/numbers.17short factual repeal fields have18source-bound comparison-only references,including one separately identified renumbering citation;all original words and operative hierarchy remain unchanged. SourceCredit4643factual comparisons are separate.9normative tables in4records are omitted at source positions and explicitly partial.465empty status blocks and92note-contained sections are accounted separately,not reconstructed bodies.23copyright/external-material contexts reproduce only federal legislative wording;no private instructional materials,textbooks,certificates,student data,accessible-format copies,manufacturing data,private works or transferred copyrights are copied or licensed. Six same-prose groups andonecross-old appropriation group preserve distinct credits,programs and statutory contexts;1555exact retained wordings are new to the prior US directory. Source fiscal periods,including2005-2010and2009-plus-five-years,are preserved and do not certify current funding. Eligible enacted notes remain separate intake candidates. No national completeness,current-force,current appropriation,human-review,indexing or ad-delivery guarantee.",
+  "humanLegalReview": false,
+  "currentLegalForceCertified": false
+}

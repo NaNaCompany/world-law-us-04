@@ -1,2 +1,6 @@
 # world-law-us-04
 Original U.S. legal text shard for the NaNa Lab world law portal.
+
+## 2026-12-15 — Title 20 original source preparation
+
+Prepared1,564 original English code snapshots from OLRC Online@119-154. This non-positive-law compilation is not assigned a title-wide enactment date or certified current legal force/current funding. The previous US03 capacity candidate exceeded the700,000,000-byte project guard;this new shard preserves US01/US02/US03 and all prior editions. Original words,credits,154en-dash identifiers,430item/subitem/proviso structures and17bounded factual history fields remain.9tables in4records are omitted and marked partial.465empty statuses and92note-contained sections are not reconstructed bodies. All1,564official bodies/headings/credits matched;23copyright/external-material contexts and9literalR.S.credits were reviewed. No private instructional materials,student data,private works or transferred rights are copied or licensed. Source/projected2337corruption checks passed;fullgenerated publisher/source/Git/Pages/HTTP verification remains before portal/main connection. Allfour publisher integrations,GTM noscript,central book banner andlocal-host guard remain in source templates. No human review,national completeness,indexing or ad-delivery guarantee.
