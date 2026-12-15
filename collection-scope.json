@@ -1,30 +1,31 @@
 {
   "repository": "world-law-us-04",
   "counts": {
-    "distinctCodeSections": 5420,
-    "distinctSourceIdentifiers": 5420,
-    "sourceSnapshotRecords": 5420,
-    "sourceTitlePackages": 5,
-    "codeTitlePackages": 5,
+    "distinctCodeSections": 6604,
+    "distinctSourceIdentifiers": 6604,
+    "sourceSnapshotRecords": 6604,
+    "sourceTitlePackages": 6,
+    "codeTitlePackages": 6,
     "positiveLawTitlePackages": 1,
-    "nonPositiveLawTitlePackages": 4,
+    "nonPositiveLawTitlePackages": 5,
     "appendixPackages": 0,
     "compiledActSections": 0,
     "federalCourtRules": 0,
-    "localNormativeBodyDocuments": 5411,
-    "sourceExcerptDocuments": 9,
-    "tableExcerptDocuments": 9,
+    "localNormativeBodyDocuments": 6594,
+    "sourceExcerptDocuments": 10,
+    "tableExcerptDocuments": 10,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 5420,
-    "localHtmlPages": 5449,
-    "sitemapUrls": 5449,
-    "immutableReleaseSitemapURLs": 5440,
-    "noteContainedSectionsNotCounted": 681,
-    "emptyStatusOnlySourceBlocksNotCounted": 1192,
+    "localLawDocuments": 6604,
+    "localHtmlPages": 6638,
+    "sitemapUrls": 6638,
+    "immutableReleaseSitemapURLs": 6628,
+    "noteContainedSectionsNotCounted": 776,
+    "emptyStatusOnlySourceBlocksNotCounted": 2407,
+    "embeddedModelSectionsNotSeparatePages": 1,
     "ruleReferencePlaceholdersNotCounted": 0,
     "externalScheduleReferencesNotCounted": 0
   },
-  "asOf": "2026-12-15T00:07:58.929087+00:00",
+  "asOf": "2026-12-15T00:50:10.143576+00:00",
   "sourceFamily": "OLRC-USLM-mixed-positive-and-nonpositive-code-sections",
   "sourceFamilies": [
     "OLRC-USLM-nonpositive-law-code-sections",
@@ -105,10 +106,25 @@
       "compiledActSections": 0,
       "federalCourtRules": 0,
       "sitemapURLs": 63
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-04/source-releases/us-title25-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title25-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title25-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title25-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title25-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title25-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 1184,
+      "codeSectionSnapshots": 1184,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 1188
     }
   ],
-  "sourceScope": "5,420 original English code snapshots from five packages. Titles 20, 21, 22 and 24 are non-positive-law compilations; Title 23 is a positive-law title. Preserve credits, editions, contexts, fiscal periods, original wording and history. Nine earlier pages omit tables and are partial. No completeness, individual current-force, current-funding, human-review, indexing or ad-delivery certification.",
+  "sourceScope": "6,604 original English code snapshots from six packages. Titles 20, 21, 22, 24 and 25 are non-positive-law compilations; Title 23 is a positive-law title. Preserve credits and explicit original absences, editions, source-unit boundaries, contexts, fiscal periods, wording and history. Ten pages omit tables and are partial. No completeness, individual current-force, current-funding, human-review, indexing or ad-delivery certification.",
   "humanLegalReview": false,
   "currentLegalForceCertified": false,
-  "newReleaseScope": "Official non-positive-law Title 24 federal code snapshots only. All 59 own bodies, headings and source credits matched actual official HTML. No title-wide enactment, individual commencement, current medical or regulatory applicability, or current funding is certified. Actual legislative credits, XML creation 2025-09-29, release current-through 2026-12-02, retrieval and individual legal operation remain distinct. Three literal Revised Statutes credits and two composite R.S./later-Act credits preserve their original citations without invented R.S. dates or Act links. No body punctuation, factual-reference or address normalization is needed. Original qualified hierarchy, attributes, numbering, words and tails remain. The 103 empty repeal or omission blocks, including 11 combined identifiers, are not reconstructed body pages. No physical note-contained sections or normative media occur in the retained own bodies. Other notes remain omitted at marked source positions. Section 225 references licensing/accreditation and Joint Commission standards; no actual private standards, accreditation manuals, licenses, clinical records, patient data, private works or confidential submissions are copied or licensed. All 59 exact retained hashes are new to the prior separated US directory, not asserted nationally unique meanings. No matching older Title 24 source identity was found among 114 existing root US metadata records; no history is deleted or overwritten. Eligible separately enacted notes remain in the continuing goal. No national completeness, individual current-force, current-funding, human-review, indexing or ad-delivery guarantee."
+  "newReleaseScope": "Official non-positive-law Title 25 federal code snapshots only. All 1184 independent own bodies and headings matched actual official HTML, including eight ordinary same-URL serial transport retries; original 403 observations remain. A statutory model contract with a duplicate internal SECTION 1 identifier is retained only inside section 5329, not counted as a second independent Code section 1. Preserve its original identifier, quoted wording and statutory context. All 1183 provided own source credits matched; section 5807 has no own credit in either official XML or HTML. Do not invent or restore that credit: separately verified GovInfo Public Law 116-174 section 8, October 20 2020, 134 Stat. 847, matches the actual original body and historical fiscal years 2020 through 2024. Keep separate authority evidence distinct from original credit text and current appropriations. Preserve 36 pure Revised Statutes credits and nine composite R.S. credits with later Acts or the explicitly identified 1946 Reorganization Plan; no undated R.S. enactment date or individual current commencement is inferred. SourceCredit presentation comparisons are factual only; no body punctuation or legal wording is normalized. Ten actual address aliases preserve original numbers, dashes and source characters. All 1215 empty status blocks, 95 note-contained sections and the embedded model are classified separately; no missing body is reconstructed. One normative table in section 5502 is independently matched and omitted at its original source position, making that page partial. Other notes and media are omitted at marked positions. Preserve three operative provisos, six levels, 85 items, five subitems and the exact qualified hierarchy, attributes, numbers, words and tails; all 259 foreign XHTML nodes remain inside the one omitted whole table. Narrow incorporation references and 69 broader references concern statutory duties and conditions only. No actual executed contract, annual funding agreement, tribal regulation, trust plan, collection image or craft design, trademark, private standard, patient/medical record, privileged mineral data, personal record, game or private work is reproduced or licensed. The Board-specific nonprofit image license is not a license to this portal; public-domain land is not copyright permission. Preserve two same-wording pairs and one cross-existing wording group in their distinct legal identities, source credits and contexts. There are 1182 retained body hashes and 1181 exact wordings new to the previous US directory, not nationally unique meanings. Existing source originals, historical editions and discovery remain. Eligible separately enacted notes remain in scope. No title-wide enactment, national completeness, individual current-force, medical applicability, current-funding, human-review, indexing or ad-delivery guarantee."
 }
